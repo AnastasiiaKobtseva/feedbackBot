@@ -1,0 +1,5 @@
+**/.DS_Store
+node_modules/
+.env
+appeals.json
+service-account-key.json

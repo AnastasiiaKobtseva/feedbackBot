@@ -1,0 +1,20 @@
+{
+  "name": "customer-feedback-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for processing customer feedback",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "googleapis": "^144.0.0",
+    "libphonenumber-js": "^1.10.54",
+    "openai": "^4.52.0",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
